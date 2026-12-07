@@ -47,7 +47,7 @@ O projeto foi desenvolvido na disciplina de Microcontroladores da Estácio, como
 | Display OLED SSD1306 | 1 | Exibição dos dados e do status |
 | LED verde | 1 | Indicação de estado normal |
 | LED vermelho | 1 | Indicação de estado crítico |
-| Resistores | — | Limitação de corrente dos LEDs |
+| Resistores | 1 | Limitação de corrente dos LEDs |
 | Fios de conexão | — | Interligação dos componentes |
 
 ## 📊 Parâmetros monitorados
@@ -62,7 +62,7 @@ O projeto foi desenvolvido na disciplina de Microcontroladores da Estácio, como
 
 > As faixas acima são critérios configurados para a simulação. Não constituem uma análise completa de potabilidade da água.
 
-## 🧠 Funcionamento do sistema
+## Funcionamento do sistema
 
 ```mermaid
 flowchart TD
@@ -90,7 +90,7 @@ flowchart TD
 | 🟢 LED verde | NORMAL | Todos os parâmetros estão dentro dos limites |
 | 🔴 LED vermelho | CRÍTICO | Pelo menos um parâmetro está fora dos limites ou o sensor de nível não respondeu |
 
-## 🛠️ Tecnologias e bibliotecas
+## Tecnologias e bibliotecas
 
 - **C++ / Arduino Framework:** desenvolvimento do firmware.
 - **ESP32:** processamento de dados e controle dos periféricos.
@@ -107,7 +107,7 @@ flowchart TD
 | `OneWire.h` | Comunicação com o DS18B20 |
 | `DallasTemperature.h` | Leitura de temperatura |
 
-## ▶️ Como simular o projeto
+## Como simular o projeto
 
 1. Acesse o [Wokwi](https://wokwi.com/).
 2. Crie um projeto com ESP32 e reproduza o circuito apresentado neste README.
@@ -116,7 +116,7 @@ flowchart TD
 5. Inicie a simulação e acompanhe as leituras no OLED e no monitor serial (115200 baud).
 6. Altere a distância, a temperatura e os três potenciômetros para observar a resposta do sistema.
 
-## 🧪 Testes e validação
+## Testes e validação
 
 Foram documentados testes individuais e de integração no Wokwi, contemplando:
 
@@ -129,7 +129,7 @@ Foram documentados testes individuais e de integração no Wokwi, contemplando:
 
 A proposta também recebeu avaliação conceitual positiva da instituição escolar parceira. Os testes foram realizados em ambiente simulado, sem implantação física no reservatório.
 
-## 🚀 Melhorias futuras
+## Melhorias futuras
 
 - [ ] Construção e validação de um protótipo físico.
 - [ ] Substituição dos potenciômetros por sensores específicos de pH, turbidez e cloro.
@@ -138,15 +138,14 @@ A proposta também recebeu avaliação conceitual positiva da instituição esco
 - [ ] Desenvolvimento de dashboard para visualização e histórico de medições.
 - [ ] Implementação de notificações automáticas.
 
-## 📄 Documentação
+## Documentação
 
 O [relatório acadêmico do HydroSense](Relatorio_Hydrosense.pdf) apresenta o diagnóstico da problemática, planejamento, requisitos funcionais, arquitetura, desenvolvimento, testes e avaliação da proposta.
 
-## 👨‍💻 Equipe de desenvolvimento
+## Equipe de desenvolvimento
 
 - Cauã Ribeiro
 - Cristhian Pereira Santana
 - Ester da Silva Nascimento
 - Gabriel Baptista Moreira dos Santos
 
-<p align="center">💧 Tecnologia, automação e sustentabilidade a serviço do monitoramento hídrico.</p>
