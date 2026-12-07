@@ -48,9 +48,8 @@ O projeto foi desenvolvido na disciplina de Microcontroladores da Estácio, como
 | LED verde | 1 | Indicação de estado normal |
 | LED vermelho | 1 | Indicação de estado crítico |
 | Resistores | 1 | Limitação de corrente dos LEDs |
-| Fios de conexão | — | Interligação dos componentes |
 
-## 📊 Parâmetros monitorados
+## Parâmetros monitorados
 
 | Parâmetro | Faixa considerada normal pelo firmware |
 |---|---|
@@ -119,12 +118,14 @@ flowchart TD
 
 ## Como simular o projeto
 
-1. Acesse o [Wokwi](https://wokwi.com/).
-2. Crie um projeto com ESP32 e reproduza o circuito apresentado neste README.
-3. Copie o conteúdo de `Hydrosense - versão final.c++` para o arquivo `sketch.ino` do simulador.
-4. Adicione as bibliotecas Adafruit GFX, Adafruit SSD1306, OneWire e DallasTemperature pelo gerenciador de bibliotecas.
-5. Inicie a simulação e acompanhe as leituras no OLED e no monitor serial (115200 baud).
-6. Altere a distância, a temperatura e os três potenciômetros para observar a resposta do sistema.
+1. Acesse esse link https://wokwi.com/projects/482778672430660609
+2. Clique em ▶️ iniciar simulação.
+3. Altere a distância no sensor HC-SR04 para simular o nível da água.
+4. Ajuste a temperatura no sensor DS18B20.
+5. Movimente os potenciômetros para alterar os valores de pH,
+   turbidez e cloro.
+6. Observe as informações no display OLED, no Monitor Serial
+   e nos LEDs indicadores.
 
 ## Testes e validação
 
