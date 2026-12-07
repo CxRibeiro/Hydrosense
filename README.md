@@ -31,7 +31,7 @@ O projeto foi desenvolvido na disciplina de Microcontroladores da Estácio, como
 ## Circuito eletrônico
 
 <p align="center">
-  <img src="circuito.webp" alt="Circuito do HydroSense no simulador Wokwi" width="650">
+  <img src="Circuito.png" alt="Circuito do HydroSense no simulador Wokwi" width="650">
 </p>
 
 <p align="center"><em>Protótipo digital desenvolvido no simulador Wokwi.</em></p>
@@ -66,15 +66,25 @@ O projeto foi desenvolvido na disciplina de Microcontroladores da Estácio, como
 
 ```mermaid
 flowchart TD
-    A[HC-SR04: nível] --> D[ESP32]
-    B[DS18B20: temperatura] --> D
-    C[Potenciômetros: pH, turbidez e cloro] --> D
-    D --> E[Conversão e validação das leituras]
-    E --> F{Todos os parâmetros adequados?}
-    F -->|Sim| G[LED verde: NORMAL]
-    F -->|Não| H[LED vermelho: CRÍTICO]
-    E --> I[Display OLED]
-    E --> J[Monitor serial]
+    A["HC-SR04<br/>Nível da água"]
+    B["DS18B20<br/>Temperatura"]
+    C["Potenciômetros<br/>pH, turbidez e cloro"]
+
+    A --> D["ESP32"]
+    B --> D
+    C --> D
+
+    D --> E["Processamento<br/>dos dados"]
+
+    E --> F{"Parâmetros<br/>dentro dos<br/>limites?"}
+    E --> G["Display OLED"]
+    E --> H["Monitor Serial"]
+
+    F -->|Sim| I["LED verde<br/>NORMAL"]
+    F -->|Não| J["LED vermelho<br/>CRÍTICO"]
+
+    style I fill:#166534,color:#fff
+    style J fill:#991b1b,color:#fff
 ```
 
 1. O HC-SR04 mede a distância até a superfície da água. O firmware calcula a porcentagem de preenchimento considerando uma caixa de 100 cm de altura.
